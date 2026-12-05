@@ -1,0 +1,98 @@
+{
+  "format_version": 1,
+  "video": {
+    "filename": "Security_Awareness_2026.mp4",
+    "size_bytes": 72649165,
+    "sha256": "ae5dac058490a76f8b86e18358812d6d5ef2f54c2590d1437e36f43f7443f345"
+  },
+  "part_size_limit_bytes": 8388608,
+  "parts": [
+    {
+      "filename": "Security_Awareness_2026.mp4.part-00",
+      "size_bytes": 8388608,
+      "sha256": "0e53191008b1868403c8f445e1616aa8c2d095eee0603713384569c5ee1a264b"
+    },
+    {
+      "filename": "Security_Awareness_2026.mp4.part-01",
+      "size_bytes": 8388608,
+      "sha256": "410da4bb7fc7d0130f5e4b0cce72220e407b6179d07bcaf05e995a52008dde6f"
+    },
+    {
+      "filename": "Security_Awareness_2026.mp4.part-02",
+      "size_bytes": 8388608,
+      "sha256": "f671063f0286e39072719f72e4f98a33f7af7bd797c3d50b7fd17c5c782c0696"
+    },
+    {
+      "filename": "Security_Awareness_2026.mp4.part-03",
+      "size_bytes": 8388608,
+      "sha256": "fa977d503d6391b35ebb56419c70185ac1c4a8bce941ec594e0d68cf8f8d9857"
+    },
+    {
+      "filename": "Security_Awareness_2026.mp4.part-04",
+      "size_bytes": 8388608,
+      "sha256": "cc9afa6092e709bf3edbfa8bf0c86393e6737aab7d2148cb557de2bcf87abc80"
+    },
+    {
+      "filename": "Security_Awareness_2026.mp4.part-05",
+      "size_bytes": 8388608,
+      "sha256": "af816f8d815bb1bc9b0d99cd1bb6f744b98bdf58b49205a086d0b1490a6f7cee"
+    },
+    {
+      "filename": "Security_Awareness_2026.mp4.part-06",
+      "size_bytes": 8388608,
+      "sha256": "d0cc775003b1015287658c2d81dc1cc06fd2cff6a93d9cf348646959a2299aae"
+    },
+    {
+      "filename": "Security_Awareness_2026.mp4.part-07",
+      "size_bytes": 8388608,
+      "sha256": "226032c12fa1b7393b9c32bfcf876caf3c124ad2d6e53c49e3bc1171c064d634"
+    },
+    {
+      "filename": "Security_Awareness_2026.mp4.part-08",
+      "size_bytes": 5540301,
+      "sha256": "ca649b71b3844a769b2b330b57222bf44129720eb18810874488815d6514f06d"
+    }
+  ],
+  "site_files": [
+    {
+      "filename": "index.html",
+      "size_bytes": 160755,
+      "sha256": "19a0b5bc9b536eeb186572071711de55a939b1fc028b43108b5ba8cec247cc4b"
+    },
+    {
+      "filename": "Security_Awareness_2026.vtt",
+      "size_bytes": 32436,
+      "sha256": "29dba097cf5bcbc788bdc9e75a61bdeb461cd4ff0e3178b8ef4ea9c0829b504b"
+    },
+    {
+      "filename": "Security_Awareness_2026.srt",
+      "size_bytes": 33792,
+      "sha256": "79a34f029bce43e18bb17c9f730b0dcc611031bff8e952e078c6389bfc046c5e"
+    },
+    {
+      "filename": "poster.jpg",
+      "size_bytes": 154461,
+      "sha256": "9831f1c4d8445315cd600f986897d0369bf7a2de1f0aeacd42778fd25b0b8b0b"
+    },
+    {
+      "filename": "transcript.html",
+      "size_bytes": 31056,
+      "sha256": "5ddda4e47d19b3f195b40dfc21a3b30fd581c462773faeb6c70c1a50a337dfc1"
+    },
+    {
+      "filename": "transcript.txt",
+      "size_bytes": 24103,
+      "sha256": "10429a3612dc092c3fb51ff04b31350668fb2f869d166a885191abb47e46f979"
+    },
+    {
+      "filename": "sources.json",
+      "size_bytes": 9047,
+      "sha256": "a13b2519744aa68445e0cbd3b5b6d4bdd8a17c71b313292c6a82913ed65560c5"
+    },
+    {
+      "filename": ".nojekyll",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

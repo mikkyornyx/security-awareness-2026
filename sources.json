@@ -1,0 +1,121 @@
+{
+  "verified_on": "2026-12-05",
+  "sources": [
+    {
+      "id": "FTC-PHISH",
+      "title": "How To Recognize and Avoid Phishing Scams",
+      "publisher": "FTC",
+      "url": "https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams",
+      "guidance": "Treat unexpected requests for money, credentials, links or attachments as suspicious. Verify through a known contact channel or independently opened service. Report using the company channel. A familiar name or logo is not proof.",
+      "caveat": "Do not copy consumer self-remediation or external reporting instructions into employee training; report to company security."
+    },
+    {
+      "id": "FTC-QR",
+      "title": "Scammers hide harmful links in QR codes to steal your information",
+      "publisher": "FTC",
+      "url": "https://consumer.ftc.gov/consumer-alerts/2023/12/scammers-hide-harmful-links-qr-codes-steal-your-information",
+      "guidance": "A QR code can hide a phishing link. Preview and inspect the destination before opening. Do not follow unexpected QR login or payment requests; open the known service independently.",
+      "caveat": "Scanning is not inevitably a compromise; the risky action is opening a malicious destination, supplying information, approving access or installing content."
+    },
+    {
+      "id": "NIST-PASSWORDS",
+      "title": "NIST SP 800-63B-4: Authentication and Authenticator Management",
+      "publisher": "NIST",
+      "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+      "guidance": "Use long, unique passwords and an approved password manager. NIST disallows routine forced password changes and prescribed character mixtures; change passwords when compromise is suspected or confirmed. Use approved passkeys/security keys where available.",
+      "caveat": "The verifier minimum is 15 characters for single-factor passwords and 8 for passwords used within MFA. Do not claim NIST mandates 16 or 20 universally; 16+ can be an organizational recommendation. Employees still follow actual company policy."
+    },
+    {
+      "id": "CISA-MFA",
+      "title": "Implementing Phishing-Resistant MFA",
+      "publisher": "CISA",
+      "url": "https://www.cisa.gov/sites/default/files/publications/fact-sheet-implementing-phishing-resistant-mfa-508c.pdf",
+      "guidance": "Prefer phishing-resistant sign-in such as appropriately configured FIDO/passkeys/security keys. Reject and report unexpected authentication prompts. Push approvals and OTP codes are susceptible to phishing or fatigue attacks.",
+      "caveat": "MFA reduces risk but does not make an account immune. Number matching is useful but is not equivalent to phishing-resistant MFA."
+    },
+    {
+      "id": "MS-DEVICE",
+      "title": "Unmasking EvilTokens: Getting to the root of device code phishing",
+      "publisher": "Microsoft",
+      "date": "2026-09-22",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/09/22/unmasking-eviltokens-getting-to-the-root-of-device-code-phishing/",
+      "guidance": "Only enter an authentication device code for a sign-in process you started on a device you recognize. A real Microsoft sign-in page can be abused to authorize an attacker session. Report codes supplied in unexpected messages or calls.",
+      "caveat": "Do not say every device-code login is malicious; genuine devices and meeting-room equipment can use it. Avoid teaching that checking the URL alone defeats this attack."
+    },
+    {
+      "id": "FBI-AI",
+      "title": "Criminals Use Generative Artificial Intelligence to Facilitate Financial Fraud",
+      "publisher": "FBI IC3",
+      "date": "2024-12-03",
+      "url": "https://www.ic3.gov/psa/2024/psa241203",
+      "guidance": "Familiar voices, faces and polished messages can be fabricated. Pause urgent or secret payment requests, call back through a trusted number, and apply normal payment approval controls.",
+      "caveat": "Do not rely on visual glitches, grammar or detecting a synthetic voice. Out-of-band verification and established approval processes matter more."
+    },
+    {
+      "id": "NCSC-AI",
+      "title": "The hidden risks of shadow AI",
+      "publisher": "UK NCSC",
+      "date": "2026-09-07",
+      "url": "https://www.ncsc.gov.uk/blogs/the-hidden-risks-of-shadow-ai",
+      "guidance": "Use company-approved AI tools and respect the permitted data classification. Do not paste secrets, customer data, confidential documents or code into an unapproved service. Ask security for an approved way to perform the task.",
+      "caveat": "Avoid claiming every AI provider trains on every prompt. Storage, training and privacy controls vary by service and plan; approval must cover the specific use."
+    },
+    {
+      "id": "CISA-RANSOM",
+      "title": "#StopRansomware Guide (October 2023), Part 2 response checklist",
+      "publisher": "CISA, FBI, NSA and MS-ISAC",
+      "date": "2023-10",
+      "url": "https://www.ic3.gov/CSA/2023/231019.pdf",
+      "guidance": "Follow the company response plan; report immediately. For a suspected infected laptop, stop work and isolate from the network if safe and consistent with the plan. Use a separate device or phone to contact security. Leave investigation and recovery to IT/security.",
+      "caveat": "Do not prescribe rebooting or powering off as the default. The guide says power down only when network isolation is not possible, because volatile evidence is lost. Do not tell staff to delete evidence, self-clean or negotiate ransom."
+    },
+    {
+      "id": "NCSC-DEVICES",
+      "title": "Top tips for staying secure online: Protect your devices",
+      "publisher": "UK NCSC",
+      "date": "2026-12-01",
+      "url": "https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/protect-your-devices",
+      "guidance": "Keep OS, apps and firmware updated; use approved trusted software sources; remove unnecessary extensions; review camera, microphone, location and photo permissions; use device locking and authorized lost-device response.",
+      "caveat": "For managed devices, refer to company-managed settings and IT instructions. Avoid universal claims that every phone supports traditional antivirus scanning or that employees should factory-reset company devices themselves."
+    },
+    {
+      "id": "FTC-WIFI",
+      "title": "Are Public Wi-Fi Networks Safe? What You Need To Know",
+      "publisher": "FTC",
+      "date": "2023-02",
+      "url": "https://consumer.ftc.gov/articles/are-public-wi-fi-networks-safe-what-you-need-know",
+      "guidance": "Use encrypted services and current software. HTTPS protects transport but does not establish that a website is genuine. For work, use company-approved remote access and verify the hotspot; a mobile hotspot is a useful alternative.",
+      "caveat": "Do not say everyone on public Wi-Fi can read HTTPS traffic or recommend any personal VPN for company data. FTC source supports encryption nuance; company remote-access requirements come from the supplied deck/policy."
+    },
+    {
+      "id": "FTC-CLICKFIX",
+      "title": "How to spot a CAPTCHA scam",
+      "publisher": "FTC",
+      "date": "2026-06-08",
+      "url": "https://consumer.ftc.gov/consumer-alerts/2026/06/how-spot-captcha-scam",
+      "guidance": "A CAPTCHA should not ask you to run operating-system commands. Do not paste commands into Run, Terminal or PowerShell to prove you are human or repair a browser. Stop and report the page.",
+      "caveat": "Do not include working malicious commands. For an employee who already executed one, tell them to report immediately and follow IT isolation instructions, not conduct their own cleanup."
+    },
+    {
+      "id": "MS-REVOKE",
+      "title": "Revoke user access in an emergency in Microsoft Entra ID",
+      "publisher": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/entra/identity/users/users-revoke-access",
+      "guidance": "Reporting suspected account compromise lets IT/security block access, revoke sessions and refresh tokens, reset credentials, and investigate persistent access. A password change alone should not be treated as full recovery.",
+      "caveat": "Revocation is not necessarily instantaneous for every application; existing access/session-token lifetimes and application behavior matter. Phrase these as IT/security actions, not an employee-admin procedure."
+    },
+    {
+      "id": "MS-COMPROMISE",
+      "publisher": "Microsoft",
+      "title": "Respond to a compromised cloud email account",
+      "url": "https://learn.microsoft.com/en-us/defender-office-365/responding-to-a-compromised-email-account",
+      "guidance": "Investigate persistent access, revoke sessions, and review authentication methods, application consent and forwarding."
+    },
+    {
+      "id": "DECK-2025",
+      "publisher": "3D Control Systems, Inc.",
+      "title": "3DControlSystems Awareness Training.pptx (uploaded 2025 course)",
+      "guidance": "Primary source for audience, branding, 13 topic areas, reporting mailbox and existing quiz endpoint."
+    }
+  ]
+}

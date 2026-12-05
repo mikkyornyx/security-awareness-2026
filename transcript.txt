@@ -1,0 +1,422 @@
+Security Awareness 2026
+3D Control Systems, Inc.
+Runtime: 21:15
+English AI narration: Annie – Lifelike (HeyGen)
+
+CHAPTERS
+
+0:00  Welcome
+1:24  Pause and verify
+2:05  Messages, links and QR codes
+4:02  Protect your sign-ins
+5:54  Passwords and recovery
+7:16  Malware and ransomware
+10:01  Devices and physical security
+11:28  Remote work and mobile security
+13:40  Protect company information
+15:05  Use AI safely
+15:57  Impersonation and payment fraud
+17:17  Report and respond
+18:42  Put it into practice
+
+FULL NARRATION
+
+0:00 — Welcome
+==============
+
+[0:00] Security Awareness 2026
+
+An urgent message asks you to sign in. It looks familiar, and you are busy. How do you decide whether to continue?
+
+This twenty twenty-six security awareness course for Three D Control Systems follows our previous training and adds situations involving artificial intelligence, modern sign-in attacks, and convincing impersonation.
+
+You will see everyday examples, practical actions, and short questions. Pause whenever you need to read, think, or take a break. Captions and a transcript accompany the video.
+
+Three habits run through the course: pause when a request feels unusual, verify it through a trusted route, and report concerns early.
+
+This version uses a synthetic narrator. At the end, complete the security awareness quiz assigned by the company.
+
+[0:46] Protect the information behind the work
+
+Security helps us protect information, maintain access to our systems, and keep work moving.
+
+A customer document, a design file, a shared folder, or a sign-in code can each be valuable. The right handling depends on the information and the company's rules.
+
+You do not need to diagnose an attack yourself. Your role is to notice an unusual request, use the approved process, and involve the right people.
+
+Technical safeguards help, but they cannot decide whether an unexpected payment request or file-sharing invitation makes business sense.
+
+If a task seems to require bypassing a safeguard, stop and ask for a safe way to complete it.
+
+1:24 — Pause and verify
+=======================
+
+[1:24] A familiar name is a starting point
+
+Imagine a message from a colleague asking for a customer file urgently. Their name and picture look right, but the request is unexpected.
+
+A displayed name, a recognizable voice, or an existing conversation does not establish that the current request is genuine. An account may also have been compromised.
+
+Look at what you are being asked to do. Does it involve sensitive information, money, new access, or a change to the usual process?
+
+Verify through a contact route you already trust. Use the company directory or a previously established number, rather than contact details included in the suspicious message.
+
+A genuine colleague can wait while you verify a consequential request.
+
+2:05 — Messages, links and QR codes
+===================================
+
+[2:05] An urgent message asks for a sign-in
+
+Here is an example of a phishing lure. A message says your files will expire today and asks you to open an attachment and sign in.
+
+The message creates urgency and offers a convenient action. It may contain accurate branding, fluent language, or details about your work.
+
+Check the full sender address and the request's context, but do not treat either as a guarantee. Attackers can use compromised accounts and genuine sharing services.
+
+If you were not expecting the document, open your usual work application independently or contact the sender through a trusted route.
+
+Do not enter credentials just because a message threatens a deadline. The example address on screen is fictional.
+
+[2:45] Handle a suspicious message safely
+
+Phishing can arrive through email, text messages, collaboration tools, social networks, or a phone call.
+
+Do not reply with a password, sign-in code, payment detail, or confidential file. Do not install software at the sender's request.
+
+If you need to check the claim, reach the service or person independently. A phone number supplied by the suspicious sender can lead back to the same attacker.
+
+Report the message using the company's approved process. If there is a reporting button, use it as instructed; otherwise contact the Security Officer.
+
+Keep the original message for investigation. If you already clicked, still report it immediately and explain what happened.
+
+[3:25] QR codes still lead to websites
+
+A QR code is a convenient way to carry a link. It does not make that link trustworthy.
+
+Use a scanner that previews the destination without opening it automatically. Read the destination before you continue.
+
+Be cautious with unexpected codes in messages or documents, and with stickers placed over legitimate codes. A shortened link can also hide the destination.
+
+If a code claims to be needed for work access, payment, or an urgent account fix, use the known service independently instead.
+
+A secure connection symbol only tells you about encryption. It does not prove that the website operator or the request is legitimate.
+
+4:02 — Protect your sign-ins
+============================
+
+[4:02] Use the strongest approved sign-in
+
+Multi-factor authentication adds protection to an account beyond a password alone.
+
+Where your work service supports them and the company approves them, use phishing-resistant methods such as passkeys or security keys.
+
+An authenticator code or push approval still helps protect an account, but a convincing attacker may trick someone into sharing a code or approving a request.
+
+Follow the enrollment instructions for your company account. Do not register an unfamiliar authenticator or recovery method because a caller tells you to.
+
+No sign-in method makes every action safe. You still need to check what you are authorizing and whether you initiated it.
+
+[4:39] An unexpected approval means stop
+
+Your phone asks you to approve a sign-in, but you are not trying to sign in. Deny the request.
+
+Do not approve it to make the notifications stop, even if the prompts repeat. A caller claiming to be support may be part of the same attempt.
+
+Never tell another person a one-time sign-in code, recovery code, or authenticator number so that they can complete your sign-in.
+
+If you initiated a legitimate sign-in, compare the displayed details with your own action. A matching number does not make an unexpected request safe.
+
+Report suspicious prompts. If you approved one by mistake, say so promptly so the security team can investigate the account.
+
+[5:17] A genuine login page can be misused
+
+Some legitimate devices use a short code that you enter on another device to finish signing in. Attackers can misuse this process.
+
+A message may ask you to enter a supplied code on a real Microsoft sign-in page to view a document or join an event.
+
+Completing that flow can authorize the attacker's device or session. A genuine login page does not establish that the code came from your own device.
+
+Only complete an approved device sign-in that you started and understand. Treat an unsolicited code in a message as suspicious.
+
+If you already entered an unexpected code or granted unfamiliar application access, stop and report it immediately.
+
+5:54 — Passwords and recovery
+=============================
+
+[5:54] Make every password unique
+
+Reusing a password means that a breach of one service can put other accounts at risk.
+
+Use a long, unique password for each account and keep it in the company-approved password manager. Let the manager generate passwords when possible.
+
+If you must remember a password, use a long passphrase that is difficult for others to guess. Avoid personal details, predictable patterns, and examples shown in training.
+
+Protect the password manager itself and follow the company's recovery process. Do not share vault access or recovery secrets through chat or email.
+
+Keep work and personal passwords separate. Use approved shared-account arrangements when collaboration is necessary, rather than sharing your own identity.
+
+[6:36] Protect recovery as carefully as sign-in
+
+Account recovery can grant access just as effectively as a normal sign-in. Keep recovery codes private and maintain approved recovery methods.
+
+If you receive an unexpected password reset message, do not assume the account is safe or already compromised. Check the service independently and report suspicious activity.
+
+Follow the company's password policy. Current guidance favors strong, unique passwords and changing them when compromise is suspected or confirmed, rather than relying on routine calendar changes alone.
+
+If you think a password was exposed, contact security and use the trusted reset process. Changing a password is not a substitute for reporting an incident.
+
+7:16 — Malware and ransomware
+=============================
+
+[7:16] Malware often starts with a small action
+
+Malware is software intended to harm a system or misuse information. Ransomware may lock files and disrupt work, and attackers may also steal information.
+
+An unexpected attachment, an untrusted download, or a fake support request can create an opening.
+
+Do not enable macros or disable protection simply because a document tells you to. Be especially cautious when a file asks for an unusual extra step before it can be viewed.
+
+Use approved software sources and the company installation process. An advertised repair tool or browser extension can introduce risk instead of solving a problem.
+
+If a security control blocks your work, ask IT for help instead of bypassing it.
+
+[7:57] A CAPTCHA should not run commands
+
+A fake verification page may look like a familiar check that you are human. It can also claim your browser needs an update or repair.
+
+The warning sign is an instruction to open a system tool, paste something from the clipboard, or run a command.
+
+A real human-verification challenge does not require you to run operating-system commands. Do not follow those instructions or install the suggested fix.
+
+Close the page and report it. If a download started or you already ran something, stop using the device and contact security immediately.
+
+Tell the responder what the page asked you to do. You do not need to reproduce the action to prove what happened.
+
+[8:35] Respond quickly to suspected ransomware
+
+Unexpected file encryption, a ransom message, or unusual security alerts need immediate attention.
+
+Stop using the affected device. If it is safe and you can do so, disconnect its wireless and wired network connections to help limit spread.
+
+Contact the Security Officer from a separate trusted device. Explain what you saw and when it started, then follow the response team's instructions.
+
+Do not pay, contact the attacker, run unapproved cleanup tools, or reconnect the device on your own. Avoid rebooting or wiping it unless the responders instruct you, because that can affect evidence.
+
+If you cannot isolate it or a safety-critical system is involved, tell the response team immediately and follow the established incident procedure.
+
+[9:19] Keep protection and recovery ready
+
+Install approved operating-system, application, and browser updates promptly. Restart when required so an update can finish.
+
+Keep company endpoint protection and the firewall enabled. Report failures or repeated warnings instead of dismissing them.
+
+Store work in the approved locations covered by company protection and recovery arrangements. A file kept only on one laptop may be difficult to recover.
+
+Synchronization and backup are different functions. Do not assume that a synchronized folder can recover every deletion or ransomware change.
+
+Follow the approved backup process for your role, and ask IT if you are unsure which locations are protected. Do not create unmanaged personal copies as a backup.
+
+10:01 — Devices and physical security
+=====================================
+
+[10:01] Protect the device and the workspace
+
+Lock your screen when you step away, even at home. Keep company devices with you or in secure storage.
+
+Use the encryption and screen-lock settings required by the company. Encryption helps protect stored data, but it does not protect an unlocked session from someone using it.
+
+Do not lend a signed-in work device or allow another person to use your account. Follow the workplace visitor and access procedures.
+
+Keep papers, screens, and whiteboards containing sensitive information out of view of unauthorized people. Check your surroundings before discussing confidential work.
+
+If someone needs legitimate access, help them use the approved process instead of making an informal exception.
+
+[10:41] Handle removable media and lost devices
+
+Do not plug an unknown USB drive or untrusted accessory into a work device. A found drive is something to hand to the appropriate team, not investigate yourself.
+
+If a company device is lost or stolen, report it promptly to IT security and your manager. Provide the device identity, location, and circumstances if known.
+
+The response team can assess access, sessions, and any available device controls. Follow their instructions for account recovery; do not delay the report while trying to fix everything yourself.
+
+Use approved processes to return, erase, or dispose of equipment. Deleting files manually is not a substitute for approved sanitization.
+
+Keep records for their required retention period and shred sensitive paper when authorized for disposal.
+
+11:28 — Remote work and mobile security
+=======================================
+
+[11:28] Use the approved remote-work setup
+
+When working remotely, use the company's approved devices, applications, and remote-access process.
+
+At home, use a securely configured wireless network with current encryption such as WPA two or WPA three. Keep the router supported and updated.
+
+Use the company-approved VPN or other remote-access service when required. Do not replace it with an arbitrary personal VPN.
+
+Choose a private place for confidential conversations. Check who can hear your meeting or see your screen, including what is visible through screen sharing.
+
+Keep work equipment secure between sessions. A familiar environment does not remove the need to lock the screen or separate company access from household use.
+
+[12:10] Treat public networks with care
+
+When practical, use a trusted mobile hotspot instead of an unfamiliar public network. Follow company remote-access requirements whichever connection you choose.
+
+If you use public Wi-Fi, confirm the legitimate network name with the venue. Avoid automatic connections to unknown networks and forget a network when you no longer need it.
+
+Use encrypted services and do not bypass browser certificate warnings. Keep your device updated and its firewall enabled.
+
+Public Wi-Fi is not automatically evidence of compromise. Equally, an encrypted connection does not make a fraudulent website trustworthy.
+
+If a hotspot asks you to install an unexpected certificate, profile, or application, stop and check with IT before continuing.
+
+[12:54] Your phone is also a work device
+
+A phone may hold company messages, documents, and the means to approve account access. Treat it accordingly.
+
+Use a strong device passcode and automatic locking that meet company requirements. Keep the operating system and apps updated.
+
+Install apps only from trusted sources permitted by company policy. Check whether microphone, camera, photos, location, or contacts access is actually needed.
+
+Follow the company's device enrollment and mobile protection requirements. Do not remove management controls or install an unsolicited configuration profile.
+
+Avoid storing company information in unmanaged apps. Report loss, suspicious prompts, or unexpected account activity promptly, especially if the phone is also an authentication device.
+
+13:40 — Protect company information
+===================================
+
+[13:40] Share only what the recipient needs
+
+Before sending a document or sharing a folder, check its contents, the intended recipient, and whether sharing is authorized.
+
+Use the company's approved collaboration tools. Select specific recipients and the permissions needed for the task, rather than broad access by default.
+
+Review email autocomplete, attachments, external guests, and shared-link settings. A correct file sent to the wrong audience is still a security concern.
+
+Keep sensitive documents in approved storage, and follow the applicable retention and disposal rules. Clean up access when it is no longer needed.
+
+If you share information with the wrong person, report it immediately. Revoking a link can help, but it does not prove that nobody already opened or copied the content.
+
+[14:25] Keep personal and company activity separate
+
+Use company accounts for authorized business activity. Avoid registering personal services with your work email address.
+
+Do not forward company files to personal email, personal storage, or an unapproved messaging app to make a task easier.
+
+Keep personal and work credentials separate, and avoid reusing passwords between them.
+
+If a customer or colleague proposes a new file-sharing service, check whether it is approved before uploading company information.
+
+When the available tools do not meet a business need, ask IT or the Security Officer for an approved option. The same principle applies to new browser extensions, automation services, and artificial-intelligence tools.
+
+15:05 — Use AI safely
+=====================
+
+[15:05] Check before giving information to AI
+
+Artificial-intelligence tools can help with work, but using a familiar personal service can move company information outside approved controls.
+
+Before pasting text, uploading a file, or enabling a connector, check that the service and the intended data use are approved.
+
+Do not put passwords, keys, confidential documents, or personal information into an unapproved tool. Removing a person's name alone may not make a document safe to share.
+
+Approval for one purpose does not automatically approve every file or connection. Give an AI tool only the information and access authorized for the task.
+
+If you are unsure, ask before uploading. If information was already shared incorrectly, report it so the company can assess the exposure.
+
+Review AI-generated output before using it in your work, and keep the normal checks and approvals for consequential decisions.
+
+15:57 — Impersonation and payment fraud
+=======================================
+
+[15:57] A convincing call still needs verification
+
+Imagine a call that sounds like a manager asking you to change a supplier's bank details and make an urgent payment.
+
+Criminals can use generated audio or video to impersonate people. They can also rely on a compromised account without using artificial intelligence at all.
+
+Do not make a consequential decision solely because a voice, face, or display name seems familiar. You may not be able to spot a convincing fake.
+
+End the call and verify through a known contact route. Confirm changes through the established payment or supplier-change process, including required approvals.
+
+Urgency, secrecy, or a request to bypass controls increases the need to verify. It does not remove it.
+
+[16:37] Verify support before granting access
+
+A caller may claim that your device is infected or your account needs an urgent repair.
+
+Do not give them your password, one-time code, or remote-control access just because they know your name or company.
+
+Do not install a support tool from an unexpected link. End the interaction and contact the actual support team through your normal company route.
+
+If support has scheduled an approved session, still confirm its purpose and follow the established process for access.
+
+If you already shared a code, installed a tool, or allowed access, disconnect the interaction and report what happened. Early reporting helps responders assess the device and the account together.
+
+17:17 — Report and respond
+==========================
+
+[17:17] Report early, even after a mistake
+
+Report suspicious activity promptly to the Security Officer using the address shown on screen: security dash S P O C at three D printer O S dot com.
+
+You can also use the company's approved IT security or manager contact route, especially if email is unavailable or the affected account may not be safe to use.
+
+Report even if you already clicked, approved a prompt, shared a file, or entered a password. A report is useful before you have proof of an attack.
+
+Include what happened, the approximate time, the affected account or device, and any action you took. Keep relevant messages and screenshots when safe.
+
+The goal is to help the response team contain the issue quickly and protect colleagues and customers.
+
+[18:02] A password reset may be only one step
+
+If an account may be compromised, report it immediately, including if you have already changed the password.
+
+Attackers may have an existing session or may have changed account settings. A password change alone does not establish that every route of access has ended.
+
+Follow the security team's recovery instructions from a trusted, clean device. Do not follow a reset link supplied by the suspicious caller or message.
+
+The team may need to revoke sessions, review authentication methods and application permissions, and check for unexpected forwarding or other changes.
+
+Do not investigate by logging back into a suspicious page. Preserve the details and let the responders guide the next step.
+
+18:42 — Put it into practice
+============================
+
+[18:42] What would you do: shared document?
+
+An unexpected document invitation tells you to enter its code on a genuine sign-in page. You did not start a device sign-in. Do you enter the code because the page is genuine, or open your known work app and verify the invitation independently? Pause and choose.
+
+Choose B. Verify the invitation through your known application or a trusted contact. A genuine page can still authorize an attacker's device code. Do not enter unsolicited codes, and report the message if it appears suspicious.
+
+[19:18] What would you do: an AI shortcut?
+
+You need to summarize a customer document quickly. Your personal AI service has a convenient upload button, but you do not know whether the company approved it. Do you upload the file to save time, or check the approved tool and permitted data use first? Pause and choose.
+
+Choose B. Check both the tool and the information you are allowed to provide. Convenience and a personal subscription do not establish company approval. If an upload already happened, report it and explain what information was included.
+
+[19:53] What would you do: an accidental click?
+
+You opened an unexpected attachment and then noticed something unusual. You are not sure whether it did any harm. Do you wait to see whether anything goes wrong, or report promptly and explain exactly what happened? Pause and choose.
+
+Choose B. Report promptly. Do not hide the action or repeat it to test the result. If malware may have run, stop using the device and follow the isolation and reporting instructions. Accurate details help the response team decide what to do.
+
+[20:28] Habits to carry into your work
+
+Before you finish, remember five practical habits.
+
+First, pause and verify unexpected requests through a trusted, independent route. Second, protect your sign-ins with unique passwords and approved multi-factor authentication.
+
+Third, keep devices updated, locked, and protected. Fourth, use approved tools and share company information only with authorized people and services.
+
+Fifth, report concerns early, including mistakes. Keep the Security Officer's reporting address where you can find it easily.
+
+Complete the security awareness quiz assigned by the company, using your company email address. The companion page also offers practice questions and chapter navigation so you can revisit any topic. Thank you for taking the time to protect our work.
+
+
+COMPANY CONTACTS
+Reporting: security-spoc@3dprinteros.com
+Existing company quiz: https://forms.gle/MjnrYFY42cHwkG7P7
+
+The practice questions in index.html do not record formal training completion.

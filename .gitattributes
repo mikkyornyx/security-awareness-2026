@@ -1,0 +1,7 @@
+*.mp4 -text
+*.jpg -text
+*.html text eol=lf
+*.vtt text eol=lf
+*.srt text eol=lf
+*.md text eol=lf
+Security_Awareness_2026.mp4.part-* -text
